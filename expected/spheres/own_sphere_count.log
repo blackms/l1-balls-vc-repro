@@ -1,0 +1,17 @@
+d=2: stored count 1 spheres (sph_d2_s0.jsonl); own exact count 1; (d-2)!=1; d^d=4
+d=3: stored count 4 spheres (sph_d3_s0.jsonl); own exact count 4; (d-2)!=1; d^d=27
+d=4: stored count 12 spheres (sph_d4_s1.jsonl); own exact count 12; (d-2)!=2; d^d=256
+d=5: stored count 30 spheres (sph_d5_s1.jsonl); own exact count 30; (d-2)!=6; d^d=3125
+d=6: stored count 96 spheres (sph_d6_chain.jsonl); own exact count 96; (d-2)!=24; d^d=46656
+k=4 d=6: chain of lift_k4 with random jitter (|.|<=1/25 per coordinate, trial 0): transversal circumscribed spheres = 24; k! = 24
+k=4 d=6: chain of lift_k4 with random jitter (|.|<=1/25 per coordinate, trial 1): transversal circumscribed spheres = 24; k! = 24
+k=4 d=6: chain of lift_k4 with random jitter (|.|<=1/25 per coordinate, trial 2): transversal circumscribed spheres = 24; k! = 24
+d=7: stored count 306 spheres (sph_d7_chain.jsonl); own exact count 306; (d-2)!=120; d^d=823543
+<root>/.venv/bin/python code/own_sphere_count.py table 7 2>&1  0.81s user 0.08s system 99% cpu 0.886 total
+tail -1  0.00s user 0.00s system 0% cpu 0.886 total
+k=5 d=7: chain of lift_k5 with random jitter (|.|<=1/25 per coordinate, trial 0): transversal circumscribed spheres = 120; k! = 120
+k=5 d=7: chain of lift_k5 with random jitter (|.|<=1/25 per coordinate, trial 1): transversal circumscribed spheres = 120; k! = 120
+k=5 d=7: chain of lift_k5 with random jitter (|.|<=1/25 per coordinate, trial 2): transversal circumscribed spheres = 120; k! = 120
+k=6 d=8: chain of lift_k6 with random jitter (|.|<=1/25 per coordinate, trial 0): transversal circumscribed spheres = 720; k! = 720
+k=6 d=8: chain of lift_k6 with random jitter (|.|<=1/25 per coordinate, trial 1): transversal circumscribed spheres = 720; k! = 720
+k=6 d=8: chain of lift_k6 with random jitter (|.|<=1/25 per coordinate, trial 2): transversal circumscribed spheres = 720; k! = 720

@@ -1,0 +1,8 @@
+3-point set of R^2: [[0, 0], [6, 1], [2, 5]] - 8/8 subsets, exact
+T1 (a) own 6-point set of R^3 x itself: 6+6 = 12 points of R^7 (Z = 3000016): all 4096 subsets realised by closed l1-balls, exact; min |dist-r| = 0.13
+T1 (b) own 6-point set of R^3 x 3 points of R^2: 6+3 = 9 points of R^6 (Z = 3000008): all 512 subsets realised by closed l1-balls, exact; min |dist-r| = 0.13
+T2 (a) stored 7 points of R^4 x itself: 14 points of R^8, depth t = 7: all 16384 subsets realised by balls B[c, |c|_1 + t], exact; min |dist-r| = 1/32
+T2 (b) stored 5 points of R^3 x itself: 10 points of R^6, depth t = 0: all 1024 subsets realised by balls B[c, |c|_1 + t], exact; min |dist-r| = 3/16
+T3 lifting: 6 points (p, Z=3000000) of R^4: all 64 subsets realised by depth-0 balls B[c, |c|_1], strict; min |dist-r| = 0.13
+T4 product: 6 (free radius, R^3) + 5 (depth 0, strict margin 3/16, scaled by lambda = 15999996) = 11 points of R^6: all 2048 subsets realised, exact; min |dist-r| = 0.13
+OMP_NUM_THREADS=1 <root>/.venv/bin/python   2.47s user 0.00s system 99% cpu 2.469 total

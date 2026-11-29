@@ -1,0 +1,42 @@
+11 points in R^6; 2048 balls checked; subsets certified: 2048 of 2048; min |distance - r| = 1/8 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+13 points in R^7; 8192 balls checked; subsets certified: 8192 of 8192; min |distance - r| = 1/8 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+4 points in R^3; 16 balls checked; subsets certified: 16 of 16; min |distance - r| = 1/8 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+6 points in R^4; 64 balls checked; subsets certified: 64 of 64; min |distance - r| = 1/10 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+8 points in R^5; 256 balls checked; subsets certified: 256 of 256; min |distance - r| = 1/12 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+11 points in R^6; 2048 balls checked; subsets certified: 2048 of 2048; min |distance - r| = 1/14 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+13 points in R^7; 8192 balls checked; subsets certified: 8192 of 8192; min |distance - r| = 1/16 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+5 points in R^3; 32 balls checked; subsets certified: 32 of 32; min |distance - r| = 3/16 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+6 points in R^3; 64 balls checked; subsets certified: 64 of 64; min |distance - r| = 11/64 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+6 points in R^3; 64 balls checked; subsets certified: 64 of 64; min |distance - r| = 146366987889541/1125899906842624 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+6 points in R^3; 64 balls checked; subsets certified: 64 of 64; min |distance - r| = 1/2 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+7 points in R^4; 128 balls checked; subsets certified: 128 of 128; min |distance - r| = 1/32 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+8 points in R^4; 256 balls checked; subsets certified: 256 of 256; min |distance - r| = 1/64 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+9 points in R^5; 512 balls checked; subsets certified: 512 of 512; min |distance - r| = 1/64 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+10 points in R^6; 1024 balls checked; subsets certified: 1024 of 1024; min |distance - r| = 3/16 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+11 points in R^6; 2048 balls checked; subsets certified: 2048 of 2048; min |distance - r| = 146366987889541/1125899906842624 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+11 points in R^6; 2048 balls checked; subsets certified: 2048 of 2048; min |distance - r| = 1/2 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+9 points in R^6; 512 balls checked; subsets certified: 512 of 512; min |distance - r| = 146366987889541/1125899906842624 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+12 points in R^7; 4096 balls checked; subsets certified: 4096 of 4096; min |distance - r| = 146366987889541/1125899906842624 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+12 points in R^7; 4096 balls checked; subsets certified: 4096 of 4096; min |distance - r| = 1/2 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball
+14 points in R^8; 16384 balls checked; subsets certified: 16384 of 16384; min |distance - r| = 1/32 (no point on a sphere: the open balls cut out the same subsets)
+SHATTERED: every subset is cut out by a closed l1-ball

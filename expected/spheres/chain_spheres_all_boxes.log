@@ -1,0 +1,13 @@
+d=3 Theorem-1 chain: boxes=125 nonsingular=6 (d!=6) nonsingular with some K_i in {0,d+1}=0 transversal spheres=1 ((d-2)!=1) radii=[Fraction(37, 2)] lemma=(1, [0], [2])
+d=3 random rational chains x300 per kind (4 kinds), ALL (d+2)^d boxes each: max spheres=1 bound (d-2)!=1; full-enumeration vs lemma mismatches=0; histogram (kind,count)->n: [((0, 0), 265), ((0, 1), 35), ((1, 0), 175), ((1, 1), 125), ((2, 0), 212), ((2, 1), 88), ((3, 0), 13), ((3, 1), 287)]
+d=4 Theorem-1 chain: boxes=1296 nonsingular=24 (d!=24) nonsingular with some K_i in {0,d+1}=0 transversal spheres=2 ((d-2)!=2) radii=[Fraction(249, 2)] lemma=(2, [0], [3])
+d=4 random rational chains x60 per kind (4 kinds), ALL (d+2)^d boxes each: max spheres=2 bound (d-2)!=2; full-enumeration vs lemma mismatches=0; histogram (kind,count)->n: [((0, 0), 60), ((1, 0), 42), ((1, 1), 16), ((1, 2), 2), ((2, 0), 55), ((2, 1), 5), ((3, 0), 3), ((3, 2), 57)]
+d=5 Theorem-1 chain: boxes=16807 nonsingular=120 (d!=120) nonsingular with some K_i in {0,d+1}=0 transversal spheres=6 ((d-2)!=6) radii=[Fraction(1385, 2)] lemma=(6, [0], [4])
+d=5 random rational chains x6 per kind (4 kinds), ALL (d+2)^d boxes each: max spheres=6 bound (d-2)!=6; full-enumeration vs lemma mismatches=0; histogram (kind,count)->n: [((0, 0), 6), ((1, 0), 6), ((2, 0), 6), ((3, 6), 6)]
+d=4 hill-climb over chains (objective: sphere count): best=2 (d-2)!=2 full-enumeration of best=2
+d=5 hill-climb over chains (objective: sphere count): best=6 (d-2)!=6 full-enumeration of best=6
+d=6 hill-climb over chains (objective: sphere count): best=1 (d-2)!=24 full-enumeration of best=None
+d=3 Prop4(b): eta=1/(2d+2)=1/8; 200 perturbations of sup-size < eta (random + corners): counts=[1] expected 1; worst direction at size 0.999*eta: 1; at 0.999/(2d): 1; at exactly 1/(2d) (still a chain): 0
+d=4 Prop4(b): eta=1/(2d+2)=1/10; 40 perturbations of sup-size < eta (random + corners): counts=[2] expected 2; worst direction at size 0.999*eta: 2; at 0.999/(2d): 2; at exactly 1/(2d) (still a chain): 0
+d=5 Prop4(b): eta=1/(2d+2)=1/12; 4 perturbations of sup-size < eta (random + corners): counts=[6] expected 6; worst direction at size 0.999*eta: 6; at 0.999/(2d): 6; at exactly 1/(2d) (still a chain): 0
+sanity non-chain d=3 [(0, 0, 0), (5, 1, 2), (1, 6, 3), (2, 3, 7)]: spheres=0

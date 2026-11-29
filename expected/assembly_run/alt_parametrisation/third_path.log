@@ -1,0 +1,6 @@
+k=4 m=4 : 11 points in R^6, 24 equal-radius spheres through the 7 base points, certificate for all 2048 subsets built in 0.4s
+k=5 m=5 : 13 points in R^7, 120 equal-radius spheres through the 8 base points, certificate for all 8192 subsets built in 2.3s
+   vc_d6_n11_permlift.jsonl identical to stored
+   vc_d7_n13_permlift.jsonl identical to stored
+vc_d6_n11_permlift.jsonl : True all 2048 subsets realised; d=6 n=11 mode=gen t=0; min |dist - r| = 1/4
+vc_d7_n13_permlift.jsonl : True all 8192 subsets realised; d=7 n=13 mode=gen t=0; min |dist - r| = 1/4

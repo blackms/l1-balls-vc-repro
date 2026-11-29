@@ -1,0 +1,23 @@
+d=3: chain of the theorem (k=1): all 125 boxes: 1 transversal circumscribed spheres = (d-2)! = 1, one radius 37/2; non-singular boxes 6 = d!, none with some K_i in {0, d+1}; forced coordinates of steps 0, d-1: [0], [2]
+   uniform  : 40 random chains, all 125 boxes each (exact): counts {0: 38, 1: 2}; max 1 <= (d-2)! = 1; method A = method B on every chain; every sphere in a "one coordinate per step" box
+   dominant : 40 random chains, all 125 boxes each (exact): counts {0: 21, 1: 19}; max 1 <= (d-2)! = 1; method A = method B on every chain; every sphere in a "one coordinate per step" box
+   jitter31 : 40 random chains, all 125 boxes each (exact): counts {1: 40}; max 1 <= (d-2)! = 1; method A = method B on every chain; every sphere in a "one coordinate per step" box
+d=4: chain of the theorem (k=2): all 1296 boxes: 2 transversal circumscribed spheres = (d-2)! = 2, one radius 249/2; non-singular boxes 24 = d!, none with some K_i in {0, d+1}; forced coordinates of steps 0, d-1: [0], [3]
+   uniform  : 24 random chains, all 1296 boxes each (exact): counts {0: 24}; max 0 <= (d-2)! = 2; method A = method B on every chain; every sphere in a "one coordinate per step" box
+   dominant : 24 random chains, all 1296 boxes each (exact): counts {0: 19, 1: 5}; max 1 <= (d-2)! = 2; method A = method B on every chain; every sphere in a "one coordinate per step" box
+   jitter31 : 24 random chains, all 1296 boxes each (exact): counts {2: 24}; max 2 <= (d-2)! = 2; method A = method B on every chain; every sphere in a "one coordinate per step" box
+d=5: chain of the theorem (k=3): all 16807 boxes: 6 transversal circumscribed spheres = (d-2)! = 6, one radius 1385/2; non-singular boxes 120 = d!, none with some K_i in {0, d+1}; forced coordinates of steps 0, d-1: [0], [4]
+   uniform  : 8 random chains, all 16807 boxes each (exact): counts {0: 8}; max 0 <= (d-2)! = 6; method A = method B on every chain; every sphere in a "one coordinate per step" box
+   dominant : 8 random chains, all 16807 boxes each (exact): counts {0: 6, 1: 2}; max 1 <= (d-2)! = 6; method A = method B on every chain; every sphere in a "one coordinate per step" box
+   jitter31 : 8 random chains, all 16807 boxes each (exact): counts {6: 8}; max 6 <= (d-2)! = 6; method A = method B on every chain; every sphere in a "one coordinate per step" box
+d=3 method B, 20000 random chains (uniform): counts {0: 18280, 1: 1720}; max 1 <= (d-2)! = 1 <= d! = 6
+d=3 method B, 20000 random chains (dominant): counts {0: 6667, 1: 13333}; max 1 <= (d-2)! = 1 <= d! = 6
+d=4 method B, 20000 random chains (uniform): counts {0: 19899, 1: 93, 2: 8}; max 2 <= (d-2)! = 2 <= d! = 24
+d=4 method B, 20000 random chains (dominant): counts {0: 12735, 1: 6470, 2: 795}; max 2 <= (d-2)! = 2 <= d! = 24
+d=5 method B, 8000 random chains (uniform): counts {0: 7999, 1: 1}; max 1 <= (d-2)! = 6 <= d! = 120
+d=5 method B, 8000 random chains (dominant): counts {0: 7079, 1: 759, 2: 128, 3: 24, 4: 9, 6: 1}; max 6 <= (d-2)! = 6 <= d! = 120
+d=6 method B, 1500 random chains (uniform): counts {0: 1500}; max 0 <= (d-2)! = 24 <= d! = 720
+d=6 method B, 1500 random chains (dominant): counts {0: 1480, 1: 15, 2: 4, 3: 1}; max 3 <= (d-2)! = 24 <= d! = 720
+d=7 method B, 250 random chains (uniform): counts {0: 250}; max 0 <= (d-2)! = 120 <= d! = 5040
+d=7 method B, 250 random chains (dominant): counts {0: 250}; max 0 <= (d-2)! = 120 <= d! = 5040
+seed 20261129 OK

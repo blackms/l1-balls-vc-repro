@@ -1,0 +1,28 @@
+k=4 d=6 n=11 extras=4
+  valid bijections among all (k+2)!: 24 {(0, 5): 24}
+  #tau 24 distinct extras patterns 16 of 16
+  radii {Fraction(106220, 1)} c0 {Fraction(117923, 2)} c_last {Fraction(93205, 2)} min |margin| extras 24 c==q coordinate coincidences 0
+  centre for identity: ['117923/2', '20', '52', '148', '436', '93205/2'] r 106220
+  fibre sizes [(1, 14), (5, 2)]
+k=5 d=7 n=13 extras=5
+  valid bijections among all (k+2)!: 120 {(0, 6): 120}
+  #tau 120 distinct extras patterns 32 of 32
+  radii {Fraction(436047, 1)} c0 {Fraction(217452, 1)} c_last {Fraction(216639, 1)} min |margin| extras 24 c==q coordinate coincidences 0
+  centre for identity: ['217452', '20', '52', '148', '436', '1300', '216639'] r 436047
+  fibre sizes [(1, 18), (3, 6), (5, 2), (7, 3), (11, 1), (19, 1), (23, 1)]
+k=6 d=8 n=16 extras=7
+  valid bijections among all (k+2)!: 720 {(0, 7): 720}
+  #tau 720 distinct extras patterns 128 of 128
+  radii {Fraction(1718866, 1)} c0 {Fraction(1558285, 2)} c_last {Fraction(1867751, 2)} min |margin| extras 24 c==q coordinate coincidences 0
+  centre for identity: ['1558285/2', '20', '52', '148', '436', '1300', '3892', '1867751/2'] r 1718866
+  fibre sizes [(1, 50), (3, 34), (5, 10), (7, 4), (9, 10), (11, 8), (13, 2), (17, 2), (19, 2), (21, 2), (25, 2), (61, 2)]
+k=7 d=9 n=19 extras=9
+  #tau 5040 distinct extras patterns 512 of 512
+  radii {Fraction(6551861, 1)} c0 {Fraction(2723233, 1)} c_last {Fraction(3811112, 1)} min |margin| extras 24 c==q coordinate coincidences 0
+  centre for identity: ['2723233', '20', '52', '148', '436', '1300', '3892', '11668', '3811112'] r 6551861
+  fibre sizes [(1, 197), (3, 107), (5, 53), (7, 10), (9, 30), (11, 23), (13, 9), (15, 12), (17, 5), (19, 4), (21, 4), (23, 5), (25, 3), (27, 2), (29, 2), (31, 7), (33, 4), (35, 7), (37, 5), (39, 2), (41, 4), (43, 1), (57, 2), (59, 1), (61, 1), (63, 1), (65, 1), (75, 1), (87, 2), (91, 1), (99, 1), (103, 1), (131, 1), (139, 1), (207, 1), (375, 1)]
+k=8 d=10 n=23 extras=12
+  #tau 40320 distinct extras patterns 4096 of 4096
+  radii {Fraction(24316344, 1)} c0 {Fraction(18665847, 2)} c_last {Fraction(29861817, 2)} min |margin| extras 24 c==q coordinate coincidences 0
+  centre for identity: ['18665847/2', '20', '52', '148', '436', '1300', '3892', '11668', '34996', '29861817/2'] r 24316344
+  fibre sizes [(1, 2162), (5, 1054), (9, 88), (13, 196), (17, 166), (21, 60), (25, 58), (29, 20), (33, 10), (37, 22), (41, 42), (45, 32), (49, 32), (53, 8), (57, 32), (61, 36), (73, 4), (81, 16), (85, 4), (89, 6), (93, 4), (97, 4), (105, 4), (125, 4), (145, 4), (157, 4), (169, 4), (181, 4), (209, 4), (245, 4), (417, 2), (437, 4), (985, 2)]

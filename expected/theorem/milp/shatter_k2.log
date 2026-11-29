@@ -1,0 +1,3 @@
+k=2 d=4 n=6 cells=1764 M=1018 masks 0..64
+RESULT k=2 d=4 n=6: exact-verified 64/64; not found 0; min exact half-gap 1001/10000 (claimed margin 1/10; >= eps: True); 0.5s
+bad: []

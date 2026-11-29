@@ -1,0 +1,16 @@
+own construction k=1 d=3 n=4 (=d+1+m(d-2), m=0): all 2^4=16 subsets realised, exact; min margin 1/8; 0.0s
+own construction k=2 d=4 n=6 (=d+1+m(d-2), m=1): all 2^6=64 subsets realised, exact; min margin 1/10; 0.0s
+own construction k=3 d=5 n=8 (=d+1+m(d-2), m=2): all 2^8=256 subsets realised, exact; min margin 1/12; 0.0s
+own construction k=4 d=6 n=11 (=d+1+m(d-2), m=4): all 2^11=2048 subsets realised, exact; min margin 1/14; 0.1s
+own construction k=5 d=7 n=13 (=d+1+m(d-2), m=5): all 2^13=8192 subsets realised, exact; min margin 1/16; 0.1s
+own construction k=6 d=8 n=16 (=d+1+m(d-2), m=7): all 2^16=65536 subsets realised, exact; min margin 1/18; 0.1s
+own construction k=7 d=9 n=19 (=d+1+m(d-2), m=9): all 2^19=524288 subsets realised, exact; min margin 1/20; 0.6s
+own construction k=8 d=10 n=23 (=d+1+m(d-2), m=12): all 2^23=8388608 subsets realised, exact; min margin 1/22; 8.1s
+own construction k=16 d=18 n=51 (m=32): sampled 3000 bit-vectors x (distinct tau 3000), 4 chain patterns each: 12000 balls exact OK; min margin 1/38; max |coordinate| 22857808866; 13.3s
+own construction k=32 d=34 n=115 (m=80): sampled 1500 bit-vectors x (distinct tau 1500), 4 chain patterns each: 6000 balls exact OK; min margin 1/70; max |coordinate| 3859841053378384834; 27.5s
+own construction k=9 d=11 n=25 (m=13): sampled 2000 bit-vectors x (distinct tau 1782), 4 chain patterns each: 8000 balls exact OK; min margin 1/24; max |coordinate| 3424850; 3.0s
+own construction k=11 d=13 n=31 (m=17): sampled 2000 bit-vectors x (distinct tau 1979), 4 chain patterns each: 8000 balls exact OK; min margin 1/28; max |coordinate| 45349642; 4.0s
+own construction k=13 d=15 n=38 (m=22): sampled 2000 bit-vectors x (distinct tau 2000), 4 chain patterns each: 8000 balls exact OK; min margin 1/32; max |coordinate| 564390354; 6.0s
+own construction k=21 d=23 n=66 (m=42): sampled 1500 bit-vectors x (distinct tau 1500), 4 chain patterns each: 6000 balls exact OK; min margin 1/48; max |coordinate| 9477080001938; 10.9s
+own construction k=27 d=29 n=90 (m=60): sampled 1000 bit-vectors x (distinct tau 1000), 4 chain patterns each: 4000 balls exact OK; min margin 1/60; max |coordinate| 11346889057660682; 12.3s
+own construction k=45 d=47 n=163 (m=115): sampled 300 bit-vectors x (distinct tau 300), 4 chain patterns each: 1200 balls exact OK; min margin 1/96; max |coordinate| 12106773471445316497039058; 10.2s

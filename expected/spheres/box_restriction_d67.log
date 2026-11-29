@@ -1,0 +1,3 @@
+sph_d6_chain.jsonl: d=6: all 262144 boxes: 96 transversal circumscribed spheres (21 distinct radii); non-singular boxes 2478, of which with some K_i in {0, d+1}: 0; file says exact = 96
+sph_d7_chain.jsonl: d=7: all 4782969 boxes: 306 transversal circumscribed spheres (15 distinct radii); non-singular boxes 12660, of which with some K_i in {0, d+1}: 0; file says exact = 306
+OK

@@ -1,0 +1,32 @@
+m(k) == sum_{i<k} s_2(i) for all k <= 65536
+k <= 2^16 with m(k) < (k/2) floor(log2 k): count 21781 first [9, 17, 18, 19, 33, 34, 35, 36, 37, 38, 39, 41]
+min_k (m(k) - (k/2)log2 k)/k = (-0.2075128090587703, 43691)  ; 0.5*log2(3)-1 = -0.20751874963942196 ; max = (0.0, 65536)
+m(k) >= (k/2)(log2 k - 1) violations: 0
+m(k) >= (k/4) log2 k violations: 0
+table d: lower d+1+m(d-2) vs paper lower 5*floor(d/3) vs paper upper 4(d+1)log2(4(d+1)):
+  d=    1 new=     2 paper_lo=     0 paper_up=    110.0  new/(d log2 d)=0.000
+  d=    2 new=     3 paper_lo=     0 paper_up=    110.0  new/(d log2 d)=1.500
+  d=    3 new=     4 paper_lo=     5 paper_up=    110.0  new/(d log2 d)=0.841
+  d=    4 new=     6 paper_lo=     5 paper_up=    110.0  new/(d log2 d)=0.750
+  d=    5 new=     8 paper_lo=     5 paper_up=    110.0  new/(d log2 d)=0.689
+  d=    6 new=    11 paper_lo=    10 paper_up=    134.6  new/(d log2 d)=0.709
+  d=    7 new=    13 paper_lo=    10 paper_up=    160.0  new/(d log2 d)=0.662
+  d=    8 new=    16 paper_lo=    10 paper_up=    186.1  new/(d log2 d)=0.667
+  d=    9 new=    19 paper_lo=    15 paper_up=    212.9  new/(d log2 d)=0.666
+  d=   10 new=    23 paper_lo=    15 paper_up=    240.2  new/(d log2 d)=0.692
+  d=   11 new=    25 paper_lo=    15 paper_up=    268.1  new/(d log2 d)=0.657
+  d=   12 new=    28 paper_lo=    20 paper_up=    296.4  new/(d log2 d)=0.651
+  d=   13 new=    31 paper_lo=    20 paper_up=    325.2  new/(d log2 d)=0.644
+  d=   14 new=    35 paper_lo=    20 paper_up=    354.4  new/(d log2 d)=0.657
+  d=   15 new=    38 paper_lo=    25 paper_up=    384.0  new/(d log2 d)=0.648
+  d=   16 new=    42 paper_lo=    25 paper_up=    413.9  new/(d log2 d)=0.656
+  d=   17 new=    46 paper_lo=    25 paper_up=    444.2  new/(d log2 d)=0.662
+  d=   18 new=    51 paper_lo=    30 paper_up=    474.8  new/(d log2 d)=0.679
+  d=   19 new=    53 paper_lo=    30 paper_up=    505.8  new/(d log2 d)=0.657
+  d=   20 new=    56 paper_lo=    30 paper_up=    537.0  new/(d log2 d)=0.648
+  d=   34 new=   115 paper_lo=    55 paper_up=    998.1  new/(d log2 d)=0.665
+  d=   66 new=   259 paper_lo=   110 paper_up=   2161.7  new/(d log2 d)=0.649
+  d=  130 new=   579 paper_lo=   215 paper_up=   4733.5  new/(d log2 d)=0.634
+  d=  258 new=  1283 paper_lo=   430 paper_up=  10377.4  new/(d log2 d)=0.621
+  d= 1026 new=  6147 paper_lo=  1710 paper_up=  49313.3  new/(d log2 d)=0.599
+new bound > 5 floor(d/3) for all d >= 4 ; d where new <= paper_lo: [3]

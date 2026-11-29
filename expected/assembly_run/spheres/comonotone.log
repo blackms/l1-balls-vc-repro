@@ -1,0 +1,8 @@
+d=2  (d-2)!=1  permutation model=1  exact box count=1  fractions-verified spheres=1  [0.0s]
+d=3  (d-2)!=1  permutation model=1  exact box count=1  fractions-verified spheres=1  [0.0s]
+d=4  (d-2)!=2  permutation model=2  exact box count=2  fractions-verified spheres=2  [0.0s]
+d=5  (d-2)!=6  permutation model=6  exact box count=6  fractions-verified spheres=6  [0.0s]
+d=6  (d-2)!=24  permutation model=24  exact box count=24  fractions-verified spheres=24  [0.1s]
+d=7  (d-2)!=120  permutation model=120  exact box count=120  fractions-verified spheres=120  [4.2s]
+   P = [[0, 0, 0, 0, 0, 0, 0], [13986, 1032, 981, 978, 1017, 1010, 963], [35952, 3022, 3008, 2970, 3040, 2995, 14942], [53976, 5052, 4974, 4934, 5054, 4982, 28948], [67948, 7081, 6970, 6966, 7078, 6999, 42926], [77970, 9045, 8976, 8958, 9118, 8975, 56962], [83937, 11055, 10983, 10990, 11102, 11008, 70976], [84969, 12031, 12004, 12026, 12065, 11997, 84987]]
+d=8  (d-2)!=720  permutation model=720  exact box count=None  fractions-verified spheres=720  [0.3s]

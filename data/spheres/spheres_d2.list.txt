@@ -1,0 +1,2 @@
+# the 1 transversal circumscribed l1-spheres of data/points/spheres_d2_n3.txt; line = c_1 ... c_2 r
+349/2 153/2 1142

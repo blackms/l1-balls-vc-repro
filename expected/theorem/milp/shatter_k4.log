@@ -1,0 +1,7 @@
+k=4 d=6 n=11 cells=633600 M=26978 masks 0..2048
+  512 done, 25s, min half-gap 0.07150
+  1024 done, 51s, min half-gap 0.07150
+  1536 done, 82s, min half-gap 0.07150
+  2048 done, 117s, min half-gap 0.07150
+RESULT k=4 d=6 n=11: exact-verified 2048/2048; not found 0; min exact half-gap 143/2000 (claimed margin 1/14; >= eps: True); 117.3s
+bad: []

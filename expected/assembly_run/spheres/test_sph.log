@@ -1,0 +1,6 @@
+2 hist {0: 87, 1: 213} mismatches so far 0
+3 hist {0: 96, 1: 100, 2: 4} mismatches so far 0
+4 hist {0: 16, 1: 8, 2: 1} mismatches so far 0
+5 fast 0 0.0 s  exact 0 sing 15634 0.014 s
+6 fast 0 0.007 s  exact 0 sing 244028 0.292 s
+7 fast 0 0.112 s  exact 0 sing 4460295 6.866 s

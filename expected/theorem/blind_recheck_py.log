@@ -1,0 +1,5 @@
+pure-python recheck k=4: 2048 balls (2048 distinct subsets = ALL) OK
+pure-python recheck k=5: 8192 balls (8192 distinct subsets = ALL) OK
+pure-python recheck k=6: 65536 balls (65536 distinct subsets = ALL) OK
+pure-python recheck k=7: 60000 balls (56789 distinct subsets, random) OK
+pure-python recheck k=8: 60000 balls (59780 distinct subsets, random) OK

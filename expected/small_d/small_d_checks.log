@@ -1,0 +1,16 @@
+scaled radius r(p)=||p||_1 : points {1: (24, 32, -47), 2: (37, 27, 6), 3: (31, -8, -41), 4: (2, -12, -12), 5: (-24, 15, -11)}
+fixed radius 20.5 : points {1: (10, 6, 7), 2: (11, 4, -9), 3: (3, -11, 1), 4: (-10, 3, -4), 5: (-6, -3, 4)}
+depth-0 table: 32/32 subsets, ||x_i - P_I|| <= ||P_I|| - 1 (i in I), >= ||P_I|| + 1 (i not in I); min |dist - ||P_I||| = 1; min ||P_I|| = 2
+fixed-radius table: 32/32 subsets with radius 20.5: max in-distance 20, min out-distance 21
+six points = origin + the 5 points of the depth-0 table: 64/64 subsets by B[P_I, ||P_I|| +- 1/2]; min |dist - r| = 1/2 (strict: closed and open balls); radii in [3/2, 605/2]
+fixed-radius table + origin with the table's centres and a free radius: 12/32 centres separate the origin both ways (not used; the six points come from the depth-0 table)
+embedding T: ||Tx||_inf = ||x||_1 on 20000 random integer vectors of R^3 (identity: max over sign vectors); bounds floor((3*2^(d-1)+1)/2) for d = 3..7: [6, 12, 24, 48, 96]
+vc_d4_n8_gen_s0.jsonl: d=4 n=8 mode=gen t=0: 256/256 subsets, min |dist - r| = 1/64
+vc_d5_n9_product.jsonl: d=5 n=9 mode=gen t=0: 512/512 subsets, min |dist - r| = 1/64
+vc_d4_n7_ptp_s0.jsonl: d=4 n=7 mode=ptp t=7: 128/128 subsets, min |dist - r| = 1/32
+vc_d3_n6_gen_s0.jsonl: d=3 n=6 mode=gen t=0: 64/64 subsets, min |dist - r| = 11/64
+Prop. 6(b) instance: VC(3) + V_0^st(3): 11 points of R^6 (tau = 1/2, mu = 1, lambda = 1): 2048/2048 subsets, strict
+Prop. 6(c) instance: the 6 points lifted to height Z = 3/2 in R^4 are strictly shattered by depth-0 balls: 64/64
+Prop. 6(d) instance: VC(3) + VC(3) <= VC(7): 12 points of R^7 (Z = 1): 4096/4096 subsets, strict
+Prop. 6(a) instance (t = 7): 14 points of R^8 by balls B[c, ||c|| + 7]: 16384/16384 subsets (closed balls)
+OK

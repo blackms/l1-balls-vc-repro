@@ -1,0 +1,11 @@
+k=1 d=3: n = k+2+m(k) = 3 points (P without p_0); ALL 2^3 = 8 subsets realised by balls of the single radius r = 37/2; min margin: chain 1/8, extras -
+k=2 d=4: n = k+2+m(k) = 5 points (P without p_0); ALL 2^5 = 32 subsets realised by balls of the single radius r = 249/2; min margin: chain 1/10, extras 27/10
+k=3 d=5: n = k+2+m(k) = 7 points (P without p_0); ALL 2^7 = 128 subsets realised by balls of the single radius r = 1385/2; min margin: chain 1/12, extras 11/4
+k=4 d=6: n = k+2+m(k) = 10 points (P without p_0); ALL 2^10 = 1024 subsets realised by balls of the single radius r = 6733/2; min margin: chain 1/14, extras 39/14
+k=5 d=7: n = k+2+m(k) = 12 points (P without p_0); ALL 2^12 = 4096 subsets realised by balls of the single radius r = 29901/2; min margin: chain 1/16, extras 45/16
+k=6 d=8: n = k+2+m(k) = 15 points (P without p_0); ALL 2^15 = 32768 subsets realised by balls of the single radius r = 124673/2; min margin: chain 1/18, extras 17/6
+k=7 d=9: n = k+2+m(k) = 18 points (P without p_0); ALL 2^18 = 262144 subsets realised by balls of the single radius r = 496465/2; min margin: chain 1/20, extras 57/20
+k=8 d=10: n = 22 points; 3000 random subsets (seed 20261129) + 6 special ones, all realised by balls of the single radius r = 1909269/2; min margin: chain 1/22, extras 63/22
+k=16 d=18: n = 50 points; 3000 random subsets (seed 20261129) + 6 special ones, all realised by balls of the single radius r = 46963972645/2; min margin: chain 1/38, extras 111/38
+k=32 d=34: n = 114 points; 3000 random subsets (seed 20261129) + 6 special ones, all realised by balls of the single radius r = 7832716338276731973/2; min margin: chain 1/70, extras 207/70
+OK

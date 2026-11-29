@@ -1,0 +1,9 @@
+paper table (pointed, t=0): patterns 32 failing exact check: []
+finder pointed: 30 / 32 0.01 s
+finder gen: 29 / 30 0.01 s
+milp pointed {1,3}: [ -0.    5.5 -47. ] 2.0000000000000147 0
+milp gen {1,3}: [ 27.25   8.75 -47.  ] 27.250000000000007 0
+finder2 ('pt', 0) 30 / 32 0.01 s
+complete ('pt', 0) 32 [] (True, None) 0.15 s
+finder2 gen 29 / 30 0.01 s
+complete gen 30 [] (True, None) 0.03 s

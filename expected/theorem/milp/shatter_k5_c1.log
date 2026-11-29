@@ -1,0 +1,7 @@
+k=5 d=7 n=13 cells=12830400 M=119938 masks 2048..4096
+  512 done, 39s, min half-gap 0.06256
+  1024 done, 90s, min half-gap 0.06256
+  1536 done, 134s, min half-gap 0.06256
+  2048 done, 172s, min half-gap 0.06256
+RESULT k=5 d=7 n=13: exact-verified 2048/2048; not found 0; min exact half-gap 1001/16000 (claimed margin 1/16; >= eps: True); 172.3s
+bad: []

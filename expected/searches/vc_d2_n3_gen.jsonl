@@ -1,0 +1,1 @@
+{"final": true, "d": 2, "n": 3, "mode": "gen", "t_param": 0, "seconds": 0.0, "restarts": 1, "milp_calls": 0, "best_heuristic_count": 6, "target": 6, "shattered": true, "P": [[14, -8], [0, -9], [-8, -19]], "cert": {"1": ["7", "-8"], "2": ["-9", "-9"], "3": ["0", "-9"], "4": ["-9", "-20"], "5": ["14", "-20"], "6": ["-9", "-20"]}}

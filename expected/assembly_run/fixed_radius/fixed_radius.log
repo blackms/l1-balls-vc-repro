@@ -1,0 +1,5 @@
+k=1 d=3: 3 = d + m(d-2) points, all 8 subsets by balls of the single radius 37/2; min margin 1/8
+k=2 d=4: 5 = d + m(d-2) points, all 32 subsets by balls of the single radius 249/2; min margin 1/10
+k=3 d=5: 7 = d + m(d-2) points, all 128 subsets by balls of the single radius 1385/2; min margin 1/12
+k=4 d=6: 10 = d + m(d-2) points, all 1024 subsets by balls of the single radius 6733/2; min margin 1/14
+k=5 d=7: 12 = d + m(d-2) points, all 4096 subsets by balls of the single radius 29901/2; min margin 1/16

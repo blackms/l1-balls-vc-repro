@@ -1,0 +1,3 @@
+k=3 d=5 n=8 cells=28224 M=5586 masks 0..256
+RESULT k=3 d=5 n=8: exact-verified 256/256; not found 0; min exact half-gap 4170833/50000000 (claimed margin 1/12; >= eps: True); 8.1s
+bad: []

@@ -1,0 +1,5 @@
+k=4 d=6 n=11: ALL 2^11 = 2048 subsets realised by explicit balls, exact check OK; min |dist-r| = 1/2; #tau used 16; 0.0s
+k=5 d=7 n=13: ALL 2^13 = 8192 subsets realised by explicit balls, exact check OK; min |dist-r| = 1/2; #tau used 32; 0.0s
+k=6 d=8 n=16: ALL 2^16 = 65536 subsets realised by explicit balls, exact check OK; min |dist-r| = 1/2; #tau used 128; 0.2s
+k=7 d=9 n=19: ALL 2^19 = 524288 subsets realised by explicit balls, exact check OK; min |dist-r| = 1/2; #tau used 512; 2.1s
+k=8 d=10 n=23: ALL 2^23 = 8388608 subsets realised by explicit balls, exact check OK; min |dist-r| = 1/2; #tau used 4096; 24.6s

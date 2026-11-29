@@ -1,0 +1,5 @@
+paper table: subsets with margin>=1 at depth 0: 32 /32; min |dist-r| = 1
+six points (table + origin): exact subsets realised, closed and open: 64 /64
+restart 0 patterns by sampling: 64
+   MILP+exact: 64 /64 for [(29, -21, 5), (-11, -7, -25), (-25, -18, -9), (24, 16, 5), (2, -5, 18), (11, 24, -9)]
+OWN 6-point shattered set in R^3: [(29, -21, 5), (-11, -7, -25), (-25, -18, -9), (24, 16, 5), (2, -5, 18), (11, 24, -9)]

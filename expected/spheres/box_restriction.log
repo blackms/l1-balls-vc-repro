@@ -1,0 +1,5 @@
+sph_d2_s0.jsonl: d=2: all 16 boxes: 1 transversal circumscribed spheres (1 distinct radii); non-singular boxes 3, of which with some K_i in {0, d+1}: 0; file says exact = 1
+sph_d3_s0.jsonl: d=3: all 125 boxes: 4 transversal circumscribed spheres (3 distinct radii); non-singular boxes 14, of which with some K_i in {0, d+1}: 0; file says exact = 4
+sph_d4_s1.jsonl: d=4: all 1296 boxes: 12 transversal circumscribed spheres (8 distinct radii); non-singular boxes 84, of which with some K_i in {0, d+1}: 0; file says exact = 12
+sph_d5_s1.jsonl: d=5: all 16807 boxes: 30 transversal circumscribed spheres (12 distinct radii); non-singular boxes 404, of which with some K_i in {0, d+1}: 0; file says exact = 30
+OK

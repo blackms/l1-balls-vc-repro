@@ -1,0 +1,41 @@
+k=2  m=1  log2(k!)=1.00
+   brute force over 2 permutations: 2 distinct patterns (target 2) -> onto: True
+   butterfly_k2.json identical to stored
+k=3  m=2  log2(k!)=2.58
+   brute force over 6 permutations: 4 distinct patterns (target 4) -> onto: True
+   butterfly_k3.json identical to stored
+k=4  m=4  log2(k!)=4.58
+   brute force over 24 permutations: 16 distinct patterns (target 16) -> onto: True
+   butterfly_k4.json identical to stored
+k=5  m=5  log2(k!)=6.91
+   brute force over 120 permutations: 32 distinct patterns (target 32) -> onto: True
+   butterfly_k5.json identical to stored
+k=6  m=7  log2(k!)=9.49
+   brute force over 720 permutations: 128 distinct patterns (target 128) -> onto: True
+   butterfly_k6.json identical to stored
+k=7  m=9  log2(k!)=12.30
+   brute force over 5040 permutations: 512 distinct patterns (target 512) -> onto: True
+   butterfly_k7.json identical to stored
+k=8  m=12  log2(k!)=15.30
+   brute force over 40320 permutations: 4096 distinct patterns (target 4096) -> onto: True
+   butterfly_k8.json identical to stored
+k=4 m=4 : n=11 points in R^6 ; 16 spheres used (radius 106220) ; all 2048 subsets realised (exact int64 check, 0.0s)
+   lift_k4.json identical to stored
+lift_k4.json : n=11 points in R^6, 16 spheres, realised subsets 2048 / 2048 -> shattered: True ; Fraction re-checks: 2016
+lift_k4.json : n=11 points in R^6, 16 spheres, realised subsets 2048 / 2048 -> shattered: True ; Fraction re-checks: 2016
+k=5 m=5 : n=13 points in R^7 ; 32 spheres used (radius 436047) ; all 8192 subsets realised (exact int64 check, 0.0s)
+   lift_k5.json identical to stored
+lift_k5.json : n=13 points in R^7, 32 spheres, realised subsets 8192 / 8192 -> shattered: True ; Fraction re-checks: 2016
+lift_k5.json : n=13 points in R^7, 32 spheres, realised subsets 8192 / 8192 -> shattered: True ; Fraction re-checks: 2016
+k=6 m=7 : n=16 points in R^8 ; 128 spheres used (radius 1718866) ; all 65536 subsets realised (exact int64 check, 0.0s)
+   lift_k6.json identical to stored
+lift_k6.json : n=16 points in R^8, 128 spheres, realised subsets 65536 / 65536 -> shattered: True ; Fraction re-checks: 2048
+lift_k6.json : n=16 points in R^8, 128 spheres, realised subsets 65536 / 65536 -> shattered: True ; Fraction re-checks: 2048
+k=7 m=9 : n=19 points in R^9 ; 512 spheres used (radius 6551861) ; all 524288 subsets realised (exact int64 check, 0.2s)
+   lift_k7.json identical to stored
+lift_k7.json : n=19 points in R^9, 512 spheres, realised subsets 524288 / 524288 -> shattered: True ; Fraction re-checks: 2048
+lift_k7.json : n=19 points in R^9, 512 spheres, realised subsets 524288 / 524288 -> shattered: True ; Fraction re-checks: 2048
+k=8 m=12 : n=23 points in R^10 ; 4096 spheres used (radius 24316344) ; all 8388608 subsets realised (exact int64 check, 3.8s)
+   lift_k8.json identical to stored
+lift_k8.json : n=23 points in R^10, 4096 spheres, realised subsets 8388608 / 8388608 -> shattered: True ; Fraction re-checks: 4096
+lift_k8.json : n=23 points in R^10, 4096 spheres, realised subsets 8388608 / 8388608 -> shattered: True ; Fraction re-checks: 4096

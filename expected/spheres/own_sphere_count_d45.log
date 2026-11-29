@@ -1,0 +1,4 @@
+d=4 (k=2) alt chain: unperturbed 2; 5 random jitters (|.|<=1/25 per coordinate): [2, 2, 2, 2, 2]; (d-2)! = 2
+d=4 (k=2) own chain: unperturbed 2; 5 random jitters (|.|<=1/25 per coordinate): [2, 2, 2, 2, 2]; (d-2)! = 2
+d=5 (k=3) alt chain: unperturbed 6; 5 random jitters (|.|<=1/25 per coordinate): [6, 6, 6, 6, 6]; (d-2)! = 6
+d=5 (k=3) own chain: unperturbed 6; 5 random jitters (|.|<=1/25 per coordinate): [6, 6, 6, 6, 6]; (d-2)! = 6

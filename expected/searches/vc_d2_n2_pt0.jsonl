@@ -1,0 +1,1 @@
+{"final": true, "d": 2, "n": 2, "mode": "pt0", "t_param": 0, "seconds": 0.0, "restarts": 1, "milp_calls": 0, "best_heuristic_count": 4, "target": 4, "shattered": true, "P": [[-8, -19], [-16, -20]], "cert": {"0": ["-17", "0"], "1": ["-8", "-19/2"], "2": ["-611/32", "-53/16"], "3": ["-17", "-21"]}}

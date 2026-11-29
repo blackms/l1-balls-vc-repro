@@ -1,0 +1,14 @@
+k=2 chain : [(0, 0, 0, 0), (77, 2, 2, 1), (115, 8, 8, 37), (117, 26, 26, 73), (118, 27, 27, 77)]
+k=2 extras: [(-3, 6, 0, 0)]  tests: [((1, 2), 1, 1, 6, 3, 0)]
+k=2 tau {1: 1, 2: 2} centre ['36', '3', '9', '153/2'] r 249/2 dist chain ['249/2', '249/2', '249/2', '249/2', '249/2'] dist q 255/2 q-r 3
+k=2 tau {1: 2, 2: 1} centre ['36', '9', '3', '153/2'] r 249/2 dist chain ['249/2', '249/2', '249/2', '249/2', '249/2'] dist q 243/2 q-r -3
+k=2 example T={p0,p2,q}: c' = ['359/10', '89/10', '31/10', '153/2'] r' = 249/2 dist: ['622/5', '623/5', '622/5', '623/5', '623/5', '607/5']
+k=1 d=3 n=4 m(k)=0: all 2^4=16 subsets realised, each by one ball; min margin chain 1/8 (=1/(2k+6)), extras -; max |coordinate| 18
+k=2 d=4 n=6 m(k)=1: all 2^6=64 subsets realised, each by one ball; min margin chain 1/10 (=1/(2k+6)), extras 27/10; max |coordinate| 118
+k=3 d=5 n=8 m(k)=2: all 2^8=256 subsets realised, each by one ball; min margin chain 1/12 (=1/(2k+6)), extras 11/4; max |coordinate| 650
+k=4 d=6 n=11 m(k)=4: all 2^11=2048 subsets realised, each by one ball; min margin chain 1/14 (=1/(2k+6)), extras 39/14; max |coordinate| 3162
+k=5 d=7 n=13 m(k)=5: all 2^13=8192 subsets realised, each by one ball; min margin chain 1/16 (=1/(2k+6)), extras 45/16; max |coordinate| 14098
+k=6 d=8 n=16 m(k)=7: all 2^16=65536 subsets realised, each by one ball; min margin chain 1/18 (=1/(2k+6)), extras 17/6; max |coordinate| 59054
+k=7 d=9 n=19 m(k)=9: all 2^19=524288 subsets realised, each by one ball; min margin chain 1/20 (=1/(2k+6)), extras 57/20; max |coordinate| 236202
+k=8 d=10 n=23 m(k)=12: all 2^23=8388608 subsets realised, each by one ball; min margin chain 1/22 (=1/(2k+6)), extras 63/22; max |coordinate| 911986
+OK

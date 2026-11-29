@@ -1,0 +1,14 @@
+k=13 m=22 : 2000 random bit vectors, mismatching test values: 0
+k=16 m=32 : 2000 random bit vectors, mismatching test values: 0
+k=32 m=80 : 2000 random bit vectors, mismatching test values: 0
+k=64 m=192 : 2000 random bit vectors, mismatching test values: 0
+k=16 m=32 : n=51 points in R^18 ; 3000 random subsets, all realised exactly by the prescribed balls (radius ~ 514609205072)
+k=32 m=80 : n=115 points in R^34 ; 300 random subsets, all realised exactly by the prescribed balls (radius ~ 78022856289531435648)
+vc_d3_n6_gen_s0.jsonl : True all 64 subsets realised; d=3 n=6 mode=gen t=0; min |dist - r| = 11/64
+vc_d4_n8_gen_s0.jsonl : True all 256 subsets realised; d=4 n=8 mode=gen t=0; min |dist - r| = 1/64
+vc_d5_n9_product.jsonl : True all 512 subsets realised; d=5 n=9 mode=gen t=0; min |dist - r| = 1/64
+vc_d4_n7_ptp_s0.jsonl : True all 128 subsets realised; d=4 n=7 mode=ptp t=7; min |dist - r| = 1/32
+vc_d6_n11_permlift.jsonl : True all 2048 subsets realised; d=6 n=11 mode=gen t=0; min |dist - r| = 1/4
+vc_d7_n13_permlift.jsonl : True all 8192 subsets realised; d=7 n=13 mode=gen t=0; min |dist - r| = 1/4
+vc_d3_n5_pt0.jsonl : True all 32 subsets realised; d=3 n=5 mode=pt0 t=0; min |dist - r| = 3/16
+vc_d2_n3_ptp.jsonl : True all 8 subsets realised; d=2 n=3 mode=ptp t=5; min |dist - r| = 1

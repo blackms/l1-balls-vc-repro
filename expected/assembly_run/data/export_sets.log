@@ -1,0 +1,34 @@
+printed_d3_n4: 4 points in R^3, k=1, max |coordinate| 18
+printed_d4_n6: 6 points in R^4, k=2, max |coordinate| 118
+printed_d5_n8: 8 points in R^5, k=3, max |coordinate| 650
+printed_d6_n11: 11 points in R^6, k=4, max |coordinate| 3162
+printed_d7_n13: 13 points in R^7, k=5, max |coordinate| 14098
+printed_d8_n16: 16 points in R^8, k=6, max |coordinate| 59054
+printed_d9_n19: 19 points in R^9, k=7, max |coordinate| 236202
+printed_d10_n23: 23 points in R^10, k=8, max |coordinate| 911986
+printed parametrisation, k = 1..8: the four programs build identical point sets
+alt_d6_n11: 11 points in R^6, k=4, max |coordinate| 163961
+alt_d7_n13: 13 points in R^7, k=5, max |coordinate| 648803
+alt_d8_n16: 16 points in R^8, k=6, max |coordinate| 2480333
+alt_d9_n19: 19 points in R^9, k=7, max |coordinate| 9210743
+alt_d10_n23: 23 points in R^10, k=8, max |coordinate| 33421601
+small_d3_n6_first: 6 points in R^3 (from data/small_d/vc_d3_n6_gen_s0.jsonl)
+small_d4_n8: 8 points in R^4 (from data/small_d/vc_d4_n8_gen_s0.jsonl)
+small_d5_n9: 9 points in R^5 (from data/small_d/vc_d5_n9_product.jsonl)
+small_d4_n7_depth7: 7 points in R^4 (from data/small_d/vc_d4_n7_ptp_s0.jsonl)
+small_d3_n5_depth0: 5 points in R^3 (from data/small_d/vc_d3_n5_pt0.jsonl)
+small_d3_n6_second: 6 points in R^3 (from data/small_d/own_d3_n6_seed1.json)
+small_d3_n6_table_plus_origin: 6 points in R^3 (origin + the five points of the table of arXiv:2611.13337)
+superadd_d7_n12: 12 points in R^7 (second 6-point set of R^3 with itself, one more coordinate)
+superadd_d6_n9: 9 points in R^6 (second 6-point set of R^3 with 3 points of R^2, one more coordinate)
+superadd_d8_n14_depth7: 14 points in R^8 (7 points of R^4 at depth 7, with themselves)
+superadd_d6_n10_depth0: 10 points in R^6 (5 points of R^3 at depth 0, with themselves)
+superadd_d6_n11: 11 points in R^6 (second 6-point set (free radius) with 5 points at depth 0 scaled by 15999996)
+superadd_d7_n12_table: 12 points in R^7 (table plus origin, with itself, one more coordinate)
+superadd_d6_n11_table: 11 points in R^6 (table plus origin (free radius) with the table at depth 0)
+spheres_d2_n3: 3 points in R^2 (from data/spheres/sph_d2_s0.jsonl): 1 circumscribed spheres listed
+spheres_d3_n4: 4 points in R^3 (from data/spheres/sph_d3_s0.jsonl): 4 circumscribed spheres listed
+spheres_d4_n5: 5 points in R^4 (from data/spheres/sph_d4_s1.jsonl): 12 circumscribed spheres listed
+spheres_d5_n6: 6 points in R^5 (from data/spheres/sph_d5_s1.jsonl): 30 circumscribed spheres listed
+spheres_d6_n7: 7 points in R^6 (from data/spheres/sph_d6_chain.jsonl): 96 circumscribed spheres listed
+spheres_d7_n8: 8 points in R^7 (from data/spheres/sph_d7_chain.jsonl): 306 circumscribed spheres listed

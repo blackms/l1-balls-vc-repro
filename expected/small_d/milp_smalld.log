@@ -1,0 +1,5 @@
+d3 first: 64/64 subsets exact-verified; bad []; min half-gap found 0.0010
+d3 second: 64/64 subsets exact-verified; bad []; min half-gap found 0.0010
+d4 n8: 256/256 subsets exact-verified; bad []; min half-gap found 0.0010
+d5 n9: 512/512 subsets exact-verified; bad []; min half-gap found 0.0010
+PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 taskset -c 12 timeout 1000    22.43s user 0.17s system 99% cpu 22.603 total

@@ -1,0 +1,4 @@
+mask 4099234: explicit ball found, realised mask == target: True, exact min margin 1/4, r=24316344, centre=['37331695/4', '5199/4', '46671/4', '52', '15569/4', '79/4', '34996', '148', '1745/4', '59723635/4']
+mask 5234371: explicit ball found, realised mask == target: True, exact min margin 1/4, r=97265377/4, centre=['18665847/2', '139985/4', '436', '5201/4', '52', '148', '3892', '46671/4', '79/4', '29861817/2']
+mask 7659343: explicit ball found, realised mask == target: True, exact min margin 1/4, r=97265377/4, centre=['18665847/2', '15567/4', '436', '34996', '20', '52', '46673/4', '5201/4', '591/4', '29861817/2']
+mask 1347843: explicit ball found, realised mask == target: True, exact min margin 1/4, r=24316344, centre=['18665847/2', '436', '1300', '3892', '79/4', '52', '46673/4', '148', '139983/4', '29861817/2']

@@ -1,0 +1,4 @@
+k=2 m=1 : n=6 points in R^4 ; 2 spheres used (radius 6022) ; all 64 subsets realised (exact int64 check, 0.0s)
+lift_k2.json : n=6 points in R^4, 2 spheres, realised subsets 64 / 64 -> shattered: True ; Fraction re-checks: 502
+k=3 m=2 : n=8 points in R^5 ; 4 spheres used (radius 24937) ; all 256 subsets realised (exact int64 check, 0.0s)
+lift_k3.json : n=8 points in R^5, 4 spheres, realised subsets 256 / 256 -> shattered: True ; Fraction re-checks: 504

@@ -1,0 +1,5 @@
+  ... 500/2048 ok=500 bad=0 46s
+  ... 1000/2048 ok=1000 bad=0 87s
+  ... 1500/2048 ok=1500 bad=0 128s
+  ... 2000/2048 ok=2000 bad=0 163s
+k=4 n=11 d=6: subsets tried 2048 (all, seed 0); exact-verified balls 2048; unresolved 0; min exact margin 1.0; 164s

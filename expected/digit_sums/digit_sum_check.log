@@ -1,0 +1,8 @@
+(R) recursion == digit-sum formula for all k <= 1000000
+(B) bit-count bounds: all k <= 4096 (brute-force count for k <= 600, block formula above)
+(L') 2S(k) >= a k + 2k - 3*2^a + 1 and S(2^a) = a 2^(a-1): all k <= 1000000
+(U),(L) exact big-integer form: all k <= 3000
+(U) S(k) <= (k/2)log2 k for all k <= 1000000; min slack over non-powers of 2: 0.377444 at k=3
+(L) S(k) >= (k/2)log2 k - k/2 + 1/2 for all k <= 1000000; min slack over k >= 2: 0.500000 at k=2
+    best possible constant on this range: max_k ((k/2)log2 k - S(k))/k = 0.207518 at k=699051  (1 - log2(3)/2 = 0.207519)
+OMP_NUM_THREADS=1 <root>/.venv/bin/python  1000000 3000  22.30s user 0.05s system 99% cpu 22.351 total

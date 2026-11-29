@@ -1,0 +1,2 @@
+alt parameters: Lemma B/C explicit conditions hold for every k in 2..150 (max q0/c_b = 0.0245)
+lift_k8: max |P| = 33421601 ; denominators in entries: [1, 2, 8] ; Sc <= 2*8*8 = 128 ; max |P|*Sc*(d+2) <= 51335579136 < 2^63 = 9223372036854775808 -> True
